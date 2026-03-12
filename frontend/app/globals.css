@@ -1,0 +1,28 @@
+:root {
+  --bg: #f6fbff;
+  --card: #ffffff;
+  --text: #10253d;
+  --primary: #58cc02;
+  --accent: #1cb0f6;
+}
+
+[data-theme="dark"] {
+  --bg: #0b0000;
+  --card: #1a0202;
+  --text: #ffd7d7;
+  --primary: #d90429;
+  --accent: #ff003c;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; background: var(--bg); color: var(--text); }
+.container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+.card { background: var(--card); border-radius: 16px; padding: 16px; box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+.grid { display: grid; gap: 16px; }
+.grid-3 { grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); }
+button { background: var(--primary); border: none; color: #fff; font-weight: 700; padding: 10px 14px; border-radius: 12px; cursor: pointer; }
+input, textarea, select { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid #d1d9e6; margin-top: 8px; }
+a { color: var(--accent); text-decoration: none; }
+.nav { display:flex; gap:12px; flex-wrap: wrap; margin-bottom: 16px; align-items:center; }
+.progress { background:#ddd; border-radius:999px; height:12px; overflow:hidden; }
+.progress > span { display:block; height:100%; background:var(--primary); }
